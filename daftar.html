@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran | Creative Class</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">CREATIVE<span>CLASS.</span></a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#workshop">Workshop</a>
+            <a href="index.html#jadwal">Jadwal</a>
+            <a href="daftar.html">Pendaftaran</a>
+            <a href="tiket.html" class="nav-button">Pesan Tiket</a>
+        </div>
+    </nav>
+</header>
+
+<main class="form-page">
+    <div class="form-container">
+
+        <p class="tagline">JOIN OUR CREATIVE COMMUNITY</p>
+        <h1>Registration Form</h1>
+
+        <p class="section-description">
+            Silakan isi formulir berikut untuk mendaftarkan diri
+            sebagai peserta workshop.
+        </p>
+
+        <form id="registrationForm">
+
+            <label for="nama">Nama Lengkap</label>
+            <input
+                type="text"
+                id="nama"
+                placeholder="Masukkan nama lengkap"
+                required
+            >
+
+            <label for="email">Email</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="contoh@email.com"
+                required
+            >
+
+            <label for="telepon">Nomor HP</label>
+            <input
+                type="tel"
+                id="telepon"
+                placeholder="08xxxxxxxxxx"
+                required
+            >
+
+            <label for="workshopPilihan">Pilih Workshop</label>
+            <select id="workshopPilihan" required>
+                <option value="">-- Pilih Workshop --</option>
+                <option value="Poster Design with Canva">
+                    Poster Design with Canva
+                </option>
+                <option value="Photo Editing with Photoshop">
+                    Photo Editing with Photoshop
+                </option>
+                <option value="Logo & Branding Design">
+                    Logo & Branding Design
+                </option>
+            </select>
+
+            <label for="alasan">Alasan Mengikuti Workshop</label>
+            <textarea
+                id="alasan"
+                rows="4"
+                placeholder="Tuliskan alasan kamu..."
+                required
+            ></textarea>
+
+            <button type="submit" class="btn-primary full-button">
+                Kirim Pendaftaran
+            </button>
+
+        </form>
+
+        <div id="registrationMessage" class="message"></div>
+
+        <div class="form-bottom">
+            <p>Sudah mendaftar?</p>
+            <a href="tiket.html">Lanjut ke Pemesanan Tiket →</a>
+        </div>
+
+    </div>
+</main>
+
+<footer>
+    <p>© 2026 Creative Class. Graphic Design Workshop.</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

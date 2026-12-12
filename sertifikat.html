@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sertifikat Saya - Creative Class</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f1f8;
+            color: #333;
+        }
+
+        nav {
+            padding: 20px 7%;
+            text-align: right;
+            background: white;
+        }
+
+        nav a {
+            color: #563b75;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 45px 20px;
+            text-align: center;
+        }
+
+        .certificate {
+            max-width: 950px;
+            margin: 30px auto;
+            padding: 12px;
+            background: #fff;
+            border: 5px double #b99a54;
+            box-shadow: 0 5px 20px #0002;
+        }
+
+        .certificate-inner {
+            border: 1px solid #b99a54;
+            padding: 35px 25px;
+            min-height: 510px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo {
+            width: 65px;
+            height: 65px;
+            border: 2px solid #b99a54;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #98752e;
+            font-size: 21px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .brand {
+            letter-spacing: 4px;
+            color: #98752e;
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+        .certificate h1 {
+            font-family: Georgia, serif;
+            font-size: 42px;
+            letter-spacing: 5px;
+            color: #49345e;
+            margin: 15px 0;
+        }
+
+        .subtitle {
+            font-size: 16px;
+            margin: 5px;
+        }
+
+        .name {
+            font-family: Georgia, serif;
+            font-size: 32px;
+            font-weight: bold;
+            color: #a17c37;
+            border-bottom: 2px solid #b99a54;
+            padding: 8px 35px;
+            margin: 12px 0;
+        }
+
+        .workshop {
+            font-size: 23px;
+            font-weight: bold;
+            color: #49345e;
+            margin: 10px;
+        }
+
+        .certificate-number {
+            font-size: 12px;
+            color: #777;
+            margin-top: 15px;
+        }
+
+        .signatures {
+            display: flex;
+            justify-content: space-around;
+            width: 100%;
+            margin-top: 35px;
+            gap: 30px;
+        }
+
+        .sign {
+            width: 40%;
+            font-size: 13px;
+        }
+
+        .signature {
+            font-family: cursive;
+            font-size: 22px;
+            color: #49345e;
+            margin: 10px 0;
+        }
+
+        .sign hr {
+            border: 0;
+            border-top: 1px solid #555;
+        }
+
+        .waiting {
+            padding: 70px 15px;
+        }
+
+        footer {
+            background: #302437;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            .certificate h1 {
+                font-size: 27px;
+            }
+
+            .name {
+                font-size: 23px;
+            }
+
+            .workshop {
+                font-size: 18px;
+            }
+
+            .certificate-inner {
+                padding: 25px 12px;
+            }
+
+            .signatures {
+                gap: 15px;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            nav, footer, .page-title {
+                display: none;
+            }
+
+            .container {
+                padding: 0;
+            }
+
+            .certificate {
+                max-width: none;
+                width: 100%;
+                margin: 0;
+                box-shadow: none;
+            }
+
+            @page {
+                size: landscape;
+                margin: 10mm;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Kembali ke Beranda</a>
+</nav>
+
+<div class="container">
+
+    <div class="page-title">
+        <h2>Sertifikat Saya</h2>
+        <p>Terima kasih telah mengikuti Creative Class Workshop.</p>
+    </div>
+
+    <div id="certificateWaiting" class="waiting" hidden>
+        <h3>Sertifikat Belum Tersedia</h3>
+        <p>Silakan lakukan pendaftaran dan pemesanan tiket terlebih dahulu.</p>
+    </div>
+
+    <div id="certificateArea" class="certificate" hidden>
+        <div class="certificate-inner">
+
+            <div class="logo">CC</div>
+
+            <div class="brand">CREATIVE CLASS</div>
+
+            <h1>CERTIFICATE</h1>
+
+            <h3>OF PARTICIPATION</h3>
+
+            <p class="subtitle">
+                Dengan bangga diberikan kepada:
+            </p>
+
+            <div class="name" id="certName"></div>
+
+            <p class="subtitle">
+                Atas partisipasinya dalam kegiatan workshop:
+            </p>
+
+            <div class="workshop" id="certWorkshop"></div>
+
+            <p class="subtitle">
+                yang diselenggarakan oleh Creative Class.
+            </p>
+
+            <div class="certificate-number">
+                Nomor Sertifikat: <span id="certNumber"></span>
+            </div>
+
+            <p class="subtitle">
+                Tanggal pelaksanaan: <span id="certDate"></span>
+            </p>
+
+            <div class="signatures">
+
+                <div class="sign">
+                    <p>Koordinator</p>
+                    <div class="signature">Holisoh Fadhillah Nur Azizah.</div>
+                    <hr>
+                    <strong>NIM. 241091700203</strong>
+                </div>
+
+                <div class="sign">
+                    <p>Pemateri</p>
+                    <div class="signature">Aditya Pratama, S.Ds.</div>
+                    <hr>
+                    <strong>NUPTK. 25678904321</strong>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Creative Class. All Rights Reserved.
+</footer>
+
+<script src="sertifikat.js"></script>
+
+</body>
+</html>

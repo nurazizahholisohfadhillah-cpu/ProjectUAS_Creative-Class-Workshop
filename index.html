@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Class | Graphic Design Workshop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">CREATIVE<span>CLASS.</span></a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#workshop">Workshop</a>
+            <a href="#jadwal">Jadwal</a>
+            <a href="daftar.html">Pendaftaran</a>
+            <a href="tiket.html" class="nav-button">Pesan Tiket</a>
+            <a href="sertifikat.html">Sertifikat Saya</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <p class="tagline">CREATIVE CLASS 2026</p>
+            <h1>Turn Your Ideas Into <span>Creative Designs.</span></h1>
+
+            <p>
+                Kembangkan kreativitas dan kemampuan desain grafis
+                bersama mentor profesional melalui workshop yang
+                menarik, interaktif, dan inspiratif.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="daftar.html" class="btn-primary">
+                    Daftar Sekarang
+                </a>
+
+                <a href="#workshop" class="btn-secondary">
+                    Lihat Workshop
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1545235617-9465d2a55698?w=800"
+                alt="Kegiatan desain grafis">
+        </div>
+    </section>
+
+    <section class="about section">
+        <p class="tagline">TENTANG KEGIATAN</p>
+        <h2>Explore Your Creativity</h2>
+
+        <p>
+            Creative Class merupakan kegiatan workshop desain grafis
+            yang ditujukan bagi mahasiswa, pelajar, dan masyarakat umum
+            yang ingin mempelajari dasar-dasar desain hingga teknik
+            pembuatan karya visual yang menarik.
+        </p>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>3+</h3>
+                <p>Materi Workshop</p>
+            </div>
+
+            <div class="info-card">
+                <h3>1 Hari</h3>
+                <p>Kegiatan Workshop</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Online</h3>
+                <p>Pendaftaran</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section workshop-section" id="workshop">
+        <p class="tagline">PILIH KELASMU</p>
+        <h2>Our Workshop</h2>
+
+        <p class="section-description">
+            Temukan materi desain yang sesuai dengan minatmu.
+        </p>
+
+        <input
+            type="text"
+            id="searchWorkshop"
+            placeholder="Cari workshop..."
+            class="search-box"
+        >
+
+        <div class="workshop-grid">
+
+            <article class="workshop-card" data-title="canva desain poster">
+                <img
+                    src="https://images.unsplash.com/photo-1504270997636-07ddfbd48945?w=600"
+                    alt="Desain poster">
+
+                <div class="card-content">
+                    <span class="category">Beginner</span>
+                    <h3>Poster Design with Canva</h3>
+
+                    <p>
+                        Belajar membuat poster kreatif dan menarik
+                        menggunakan Canva.
+                    </p>
+
+                    <a href="daftar.html" class="card-link">
+                        Ikuti Workshop →
+                    </a>
+                </div>
+            </article>
+
+            <article class="workshop-card" data-title="adobe photoshop editing foto">
+                <img
+                    src="https://images.unsplash.com/photo-1572044162444-ad60f128bdea?w=600"
+                    alt="Editing foto">
+
+                <div class="card-content">
+                    <span class="category">Intermediate</span>
+                    <h3>Photo Editing with Photoshop</h3>
+
+                    <p>
+                        Pelajari teknik editing foto dan manipulasi
+                        gambar menggunakan Photoshop.
+                    </p>
+
+                    <a href="daftar.html" class="card-link">
+                        Ikuti Workshop →
+                    </a>
+                </div>
+            </article>
+
+            <article class="workshop-card" data-title="logo branding desain">
+                <img
+                    src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=600"
+                    alt="Desain logo">
+
+                <div class="card-content">
+                    <span class="category">Beginner</span>
+                    <h3>Logo & Branding Design</h3>
+
+                    <p>
+                        Mengenal prinsip desain logo dan membangun
+                        identitas visual sebuah brand.
+                    </p>
+
+                    <a href="daftar.html" class="card-link">
+                        Ikuti Workshop →
+                    </a>
+                </div>
+            </article>
+
+        </div>
+
+        <p id="noResult" class="no-result">
+            Workshop tidak ditemukan.
+        </p>
+    </section>
+
+    <section class="section schedule-section" id="jadwal">
+        <p class="tagline">JADWAL KEGIATAN</p>
+        <h2>Workshop Schedule</h2>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Waktu</th>
+                        <th>Kegiatan</th>
+                        <th>Materi</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>08.00 - 09.00</td>
+                        <td>Registrasi</td>
+                        <td>Pendaftaran Peserta</td>
+                    </tr>
+
+                    <tr>
+                        <td>09.00 - 10.30</td>
+                        <td>Sesi 1</td>
+                        <td>Dasar Desain Grafis</td>
+                    </tr>
+
+                    <tr>
+                        <td>10.30 - 12.00</td>
+                        <td>Sesi 2</td>
+                        <td>Praktik Canva</td>
+                    </tr>
+
+                    <tr>
+                        <td>13.00 - 14.30</td>
+                        <td>Sesi 3</td>
+                        <td>Photo Editing</td>
+                    </tr>
+
+                    <tr>
+                        <td>14.30 - 15.00</td>
+                        <td>Penutupan</td>
+                        <td>Sertifikat dan Dokumentasi</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready to Be Creative?</h2>
+        <p>Jangan lewatkan kesempatan untuk mengembangkan kemampuan desainmu.</p>
+
+        <a href="daftar.html" class="btn-primary">
+            Daftar Workshop
+        </a>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Creative Class. Graphic Design Workshop.</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

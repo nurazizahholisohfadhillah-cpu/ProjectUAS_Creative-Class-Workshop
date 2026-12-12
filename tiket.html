@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemesanan Tiket | Creative Class</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">CREATIVE<span>CLASS.</span></a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#workshop">Workshop</a>
+            <a href="index.html#jadwal">Jadwal</a>
+            <a href="daftar.html">Pendaftaran</a>
+            <a href="tiket.html" class="nav-button">Pesan Tiket</a>
+        </div>
+    </nav>
+</header>
+
+<main class="form-page">
+    <div class="form-container">
+
+        <p class="tagline">SECURE YOUR SEAT</p>
+        <h1>Ticket Booking</h1>
+
+        <p class="section-description">
+            Pesan tiket workshop dan pastikan tempatmu sudah tersedia.
+        </p>
+
+        <div id="participantInfo" class="participant-info">
+            <h3>Data Peserta</h3>
+            <p>Nama: <span id="displayNama">Belum tersedia</span></p>
+            <p>Email: <span id="displayEmail">Belum tersedia</span></p>
+            <p>Workshop: <span id="displayWorkshop">Belum tersedia</span></p>
+        </div>
+
+        <form id="ticketForm">
+
+            <label for="jenisTiket">Jenis Tiket</label>
+
+            <select id="jenisTiket" required>
+                <option value="">-- Pilih Tiket --</option>
+                <option value="Regular">Regular - Rp50.000</option>
+                <option value="VIP">VIP - Rp75.000</option>
+            </select>
+
+            <label for="jumlahTiket">Jumlah Tiket</label>
+
+            <input
+                type="number"
+                id="jumlahTiket"
+                min="1"
+                max="5"
+                value="1"
+                required
+            >
+
+            <div class="price-box">
+                <p>Total Pembayaran</p>
+                <h2 id="totalHarga">Rp0</h2>
+            </div>
+
+            <button type="submit" class="btn-primary full-button">
+                Pesan Tiket Sekarang
+            </button>
+
+        </form>
+
+        <div id="ticketMessage" class="message"></div>
+
+        <section class="ticket-schedule">
+            <h2>Jadwal Workshop</h2>
+
+            <div class="schedule-item">
+                <span>08.00 - 09.00</span>
+                <p>Registrasi Peserta</p>
+            </div>
+
+            <div class="schedule-item">
+                <span>09.00 - 10.30</span>
+                <p>Dasar Desain Grafis</p>
+            </div>
+
+            <div class="schedule-item">
+                <span>10.30 - 12.00</span>
+                <p>Praktik Canva</p>
+            </div>
+
+            <div class="schedule-item">
+                <span>13.00 - 14.30</span>
+                <p>Photo Editing</p>
+            </div>
+
+            <div class="schedule-item">
+                <span>14.30 - 15.00</span>
+                <p>Penutupan</p>
+            </div>
+        </section>
+
+        <a href="index.html" class="back-link">
+            ← Kembali ke Beranda
+        </a>
+
+    </div>
+</main>
+
+<footer>
+    <p>© 2026 Creative Class. Graphic Design Workshop.</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
